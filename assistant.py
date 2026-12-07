@@ -13,6 +13,9 @@ class AIAssistant:
     def __init__(self, assistant_name, user_name):
         self.assistant_name = assistant_name
         self.user_name = user_name
+
+        self.version = "0.3"
+
         self.conversation_history = load_history()
         self.message_count = 0
         self.is_running = True
