@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal conversation memory
+conversation.json
+
+# API keys and secrets
+.env
+
+# VS Code settings
+.vscode/
